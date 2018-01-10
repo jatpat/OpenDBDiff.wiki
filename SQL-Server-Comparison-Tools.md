@@ -93,3 +93,5 @@ deletion</a> :( </li><li>Stack Overflow
 </div>
 <div></div>
 
+<br/>
+<p><b>NOTE:</b> Original document reference:  <a href="https://opendbdiff.codeplex.com/documentation">https://opendbdiff.codeplex.com/documentation</a></p>
